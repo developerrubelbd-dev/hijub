@@ -285,6 +285,17 @@
             .bkash-top-banner .highlight-text { font-size: 20px; }
             .footer-two-col-links { gap: 14px; padding: 0 12px 20px; }
         }
+
+        /* Netlify-এর নিচের ফ্লোটিং ব্যাজ লুকানোর কোড */
+        [class*="netlify-badge"],
+        [id*="netlify-badge"],
+        iframe[src*="netlify.com"],
+        a[href*="netlify.com?utm_campaign=badge"] {
+            display: none !important;
+            visibility: hidden !important;
+            opacity: 0 !important;
+            pointer-events: none !important;
+        }
     </style>
 </head>
 <body class="theme_crimson">
